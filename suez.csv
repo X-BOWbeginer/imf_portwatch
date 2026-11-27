@@ -1,0 +1,5 @@
+date,year,month,day,portid,portname,n_container,n_dry_bulk,n_general_cargo,n_roro,n_tanker,n_cargo,n_total,capacity_container,capacity_dry_bulk,capacity_general_cargo,capacity_roro,capacity_tanker,capacity_cargo,capacity
+2026-11-19,2026,11,19,chokepoint1,Suez Canal,19,11,10,1,11,41,52,1082263,387899,46211,10489,587920,1526863,2114784
+2026-11-20,2026,11,20,chokepoint1,Suez Canal,16,9,4,3,20,32,52,807989,281902,14987,10275,981914,1115155,2097069
+2026-11-21,2026,11,21,chokepoint1,Suez Canal,10,13,4,1,15,28,43,533049,506021,10787,2808,838550,1052666,1891216
+2026-11-22,2026,11,22,chokepoint1,Suez Canal,15,3,3,0,12,21,33,897222,138405,5128,0,679314,1040755,1720069
